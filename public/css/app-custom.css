@@ -1,0 +1,79 @@
+/* =============================================================
+File: public/css/app-custom.css
+============================================================= */
+
+:root{
+  /* Core tokens */
+  --bg:#0b0f19;             /* page background */
+  --panel:#121a2a;          /* card background */
+  --panel-2:#0f1624;        /* darker card */
+  --txt:#dfe6f1;            /* body text */
+  --dim:#98a3b3;            /* secondary text */
+  --border:#223149;         /* borders */
+  --muted:rgba(255,255,255,.04); /* hover fill */
+  --pri:#2c7be5;           
+  --success:#4cc38a;
+  --warning:#f0c36a;
+  --danger:#ef5b5b;
+  --info:#57b6f3;
+}
+
+[data-theme="light"]{
+  --bg:#f6f8fb;
+  --panel:#ffffff;
+  --panel-2:#f3f6fb;
+  --txt:#0b1321;
+  --dim:#5a6576;
+  --border:#e5e9f2;
+  --muted:rgba(0,0,0,.04);
+}
+
+/* Base */
+body.bg-app{background:var(--bg);} 
+.text-app{color:var(--txt);} 
+
+.border, .border-top, .border-end, .border-bottom, .border-start{border-color:var(--border)!important}
+
+.card{background:var(--panel); color:var(--txt); border-color:var(--border)}
+.card-panel{background:linear-gradient(180deg, rgba(28,59,117,.45), rgba(17,27,46,.7)); border-color:#284273}
+.card-glass{backdrop-filter: blur(6px); background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); border-color:var(--border)}
+.card-stat .h3{letter-spacing:.5px}
+
+/* KPI cards */
+.card-kpi{background:var(--panel-2); border:1px solid var(--border)}
+.card-kpi.success{box-shadow:0 0 0 1px rgba(76,195,138,.15) inset}
+.card-kpi.danger{box-shadow:0 0 0 1px rgba(239,91,91,.15) inset}
+.card-kpi.warning{box-shadow:0 0 0 1px rgba(240,195,106,.2) inset}
+.card-kpi.info{box-shadow:0 0 0 1px rgba(87,182,243,.2) inset}
+
+/* Sidebar */
+.app-sidebar{width:64px; background:rgba(255,255,255,.02)}
+.logo-img{width:36px; height:36px}
+.app-nav .nav-link{width:44px; height:44px; display:flex; align-items:center; justify-content:center; color:var(--dim); border-radius:12px; border:1px solid transparent}
+.app-nav .nav-link:hover, .app-nav .nav-link.active{background:var(--muted); color:var(--txt); border-color:var(--border)}
+.btn-icon{width:44px; height:44px; border:1px solid var(--border); background:var(--panel); color:var(--dim); border-radius:12px}
+.btn-icon:hover{color:var(--txt); background:var(--muted)}
+
+/* Hero */
+.app-hero{background:linear-gradient(180deg, rgba(10,16,28,.95), rgba(10,16,28,.75)); position:relative}
+.app-hero .h5{letter-spacing:.3px}
+.app-hero-bg{position:absolute; inset:0; background:
+  radial-gradient(600px 300px at 90% -10%, rgba(70,143,255,.15), transparent 60%),
+  radial-gradient(900px 500px at -10% -20%, rgba(38,71,116,.12), transparent 40%),
+  url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="%23ffffff" stop-opacity="0.08"/><stop offset="100%" stop-color="%23000000" stop-opacity="0"/></radialGradient></defs><rect width="100" height="100" fill="url(%23g)"/></svg>') center/cover no-repeat; opacity:.6; pointer-events:none}
+
+/* Placeholders */
+.map-placeholder, .chart-placeholder, .calendar-placeholder{
+  height:320px; display:flex; align-items:center; justify-content:center; color:var(--dim); background:repeating-linear-gradient(45deg, rgba(255,255,255,.02) 0 8px, rgba(255,255,255,.04) 8px 16px)
+}
+
+/* Timeline */
+.app-timeline{display:grid; gap:10px}
+.app-timeline .item{padding:10px 12px; background:var(--panel-2); border:1px solid var(--border); border-radius:12px}
+.app-timeline .title{font-weight:600}
+.app-timeline .meta{font-size:.825rem; color:var(--dim)}
+
+/* Footer */
+.app-footer{background:rgba(255,255,255,.02)}
+
+
